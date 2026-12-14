@@ -1,0 +1,3 @@
+# NBL Estimated Wins Added
+
+An interactive dashboard estimating how many regular-season wins each Australian NBL player adds over a replacement-level player, using John Hollinger's Estimated Wins Added method rebuilt with constants fitted to NBL data (40-minute games, NBL replacement levels and win curve), from 2015-16 to the current season, with leaderboards, player histories, team checks and a value finder: **[wcashion.github.io/nbl-ewa](https://wcashion.github.io/nbl-ewa/)**. Data from [nblR](https://github.com/JaseZiv/nblr_data) by JaseZiv, compiled from NBL official statistics. Non-commercial analytics project.
